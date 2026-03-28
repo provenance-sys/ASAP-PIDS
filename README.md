@@ -18,7 +18,7 @@ pip install pyg-lib==0.2.0 torch-scatter==2.1.2 torch-sparse==0.6.17 \
 ## Dataset
 
 This project uses data from the [DARPA Transparent Computing (TC) Program](https://github.com/darpa-i2o/Transparent-Computing/blob/master/README-E3.md).
-<!--
+
 After downloading, place the data in the following folder structure:
 ```
 DARPAE3/
